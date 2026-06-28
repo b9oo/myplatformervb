@@ -1,0 +1,49 @@
+{
+    "name": "MyPlatformer",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "animation": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v0.15.11",
+        "tag": "v0.15.11",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/452de42faf4a73e15ffa74ce8d473db8b68e22bc",
+        "target": "4.0.14",
+        "pxt": "5.30.38",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#523c4e",
+        "#2a2a3a",
+        "#3e5442",
+        "#84545c",
+        "#38607c",
+        "#5c7a56",
+        "#101024",
+        "#b27e56",
+        "#d44e52",
+        "#55a894",
+        "#80ac40",
+        "#ec8a4b",
+        "#8bd0ba",
+        "#ffcc68",
+        "#fff8c0"
+    ]
+}
